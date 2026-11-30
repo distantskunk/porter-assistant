@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "porter-assistant": {
+      "type": "http",
+      "url": "https://porter-assistant-mcp.vercel.app/mcp"
+    }
+  }
+}

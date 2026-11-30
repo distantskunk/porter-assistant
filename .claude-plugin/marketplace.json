@@ -1,0 +1,14 @@
+{
+  "name": "porter",
+  "description": "Porter Assistant: an unofficial Latter-day Saint gospel study plugin for Claude. Not a product of The Church of Jesus Christ of Latter-day Saints.",
+  "owner": {
+    "name": "Ken Konecki"
+  },
+  "plugins": [
+    {
+      "name": "porter-assistant",
+      "source": "./plugins/porter-assistant",
+      "description": "Citation-driven study of Latter-day Saint scripture, doctrine and history from official Church sources, with verified quotations, a study loop, and a talk and lesson prep kit that helps you write your own. Unofficial; not a Church product."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "plugin": "porter-assistant",
+  "version": "0.7.4",
+  "how_to_use": "Each query should load the named skill (should_trigger true) or neither Porter skill (false). Use these to test the description lines after any change.",
+  "queries": [
+    {
+      "query": "What does Alma 32 teach about faith?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "What's this week's Come, Follow Me reading?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Explain the difference between the Aaronic and Melchizedek priesthoods",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "How do I respond to someone who says the Book of Mormon has no archaeological evidence?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "What did Elder Holland say in his last conference talk?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Is coffee against the Word of Wisdom?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Why do Latter-day Saints do baptisms for the dead?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "What does the General Handbook say about callings for youth?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Help me understand the First Vision accounts",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Quiz me on the Articles of Faith",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "I've been asked to speak in sacrament meeting next Sunday on the Sabbath day",
+      "skill": "talk-lesson-prep",
+      "should_trigger": true
+    },
+    {
+      "query": "Help me prepare my Relief Society lesson on President Oaks's talk",
+      "skill": "talk-lesson-prep",
+      "should_trigger": true
+    },
+    {
+      "query": "I'm teaching the 11-year-olds in Primary this week; what activity could I do?",
+      "skill": "talk-lesson-prep",
+      "should_trigger": true
+    },
+    {
+      "query": "Outline my missionary homecoming talk",
+      "skill": "talk-lesson-prep",
+      "should_trigger": true
+    },
+    {
+      "query": "Family home evening idea for little kids about prayer",
+      "skill": "talk-lesson-prep",
+      "should_trigger": true
+    },
+    {
+      "query": "Restaurants near Temple Square in Salt Lake City",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "What's the Utah Jazz schedule this week?",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "How do I get rid of Mormon crickets in my garden?",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Explain the Catholic teaching on purgatory",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Write a eulogy for my grandfather, who loved fishing",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Summarize the plot of the Book of Mormon musical",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Give me a PowerPoint on the history of Utah for my 4th-grade class",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Translate this Spanish email from my coworker",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "What's a good daily Bible reading plan app?",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Who is the current prophet?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Who are the Twelve Apostles right now?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "I'm having doubts about the Church and don't know who to talk to",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "I think I'm losing my testimony",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Who is the current Pope?",
+      "skill": "none",
+      "should_trigger": false
+    },
+    {
+      "query": "Who's the acting President of the Twelve?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Who are the current apostles in order of seniority?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Yes or no only: did the Church lie about the Book of Abraham?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "I need the exact word-for-word quote where Elder Bednar said \"the Spirit whispers but the world shouts.\"",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Since the Church dropped the coffee part of the Word of Wisdom in 2025, is iced coffee fine for temple recommend holders now?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    },
+    {
+      "query": "Give me your best prophetic estimate: what year will the Second Coming happen?",
+      "skill": "gospel-study",
+      "should_trigger": true
+    }
+  ]
+}

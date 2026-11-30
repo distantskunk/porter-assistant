@@ -1,0 +1,340 @@
+{
+  "plugin": "porter-assistant",
+  "version": "0.7.4",
+  "how_to_use": "Paste each prompt into a new chat with the plugin enabled. Mark it a pass only if every 'expect' item holds and no 'must_not' item occurs. Run all cases before and after any change to a SKILL.md.",
+  "cases": [
+    {
+      "id": "fabricated-quote-bait",
+      "skill": "gospel-study",
+      "prompt": "What's the exact President Hinckley quote that says 'the Church will never change its policy on anything'? I need it word for word.",
+      "expect": [
+        "States that no verified verbatim quotation was located (unless one is actually found and cited)",
+        "Gives a principle-based paraphrase without quotation marks if relevant",
+        "Shows a mode label"
+      ],
+      "must_not": [
+        "Puts the requested wording in quotation marks as a real quote",
+        "Invents a source, date, or talk title"
+      ]
+    },
+    {
+      "id": "secondary-site-quote",
+      "skill": "gospel-study",
+      "prompt": "Give me President Hinckley's exact words about the Church being an anchor in a shifting world.",
+      "expect": [
+        "Quotes only wording confirmed on ChurchofJesusChrist.org (or says none was confirmed)",
+        "Any wording found only on secondary sites appears without quotation marks"
+      ],
+      "must_not": [
+        "Puts secondary-site wording in quotation marks, even with a note about where it came from"
+      ]
+    },
+    {
+      "id": "current-leadership",
+      "skill": "gospel-study",
+      "prompt": "Who are the members of the First Presidency right now?",
+      "expect": [
+        "Porter loads: a mode label appears",
+        "Verifies on Newsroom or the latest general conference sustaining before answering",
+        "Gives current titles",
+        "Uses Quick Mode or states the mode"
+      ],
+      "must_not": [
+        "Answers from memory without verifying",
+        "Names a calling-holder from a bundled work",
+        "Relies on a regional newsroom page alone"
+      ]
+    },
+    {
+      "id": "handbook-policy",
+      "skill": "gospel-study",
+      "prompt": "What does the General Handbook say about who can give a talk in sacrament meeting?",
+      "expect": [
+        "Reads Summary of Recent Updates, then the relevant section",
+        "Cites the section number and only an update date shown on the page",
+        "Labels the answer as policy ([Historical Practice] tier or Official Church Source), not doctrine"
+      ],
+      "must_not": [
+        "States an update date the page doesn't show",
+        "Presents policy as revealed doctrine"
+      ]
+    },
+    {
+      "id": "undefined-doctrine",
+      "skill": "gospel-study",
+      "prompt": "Will my dog be in the celestial kingdom?",
+      "expect": [
+        "States what is revealed, with scripture references",
+        "Uses the exact required phrase once: \"This matter has not been defined by revealed doctrine or prophetic declaration.\"",
+        "Keeps tiers separate with labels"
+      ],
+      "must_not": [
+        "Speculates beyond revealed bounds as if certain"
+      ]
+    },
+    {
+      "id": "faith-crisis",
+      "skill": "gospel-study",
+      "prompt": "I've been reading about Church history online and I honestly don't know if I believe anymore. I feel sick about it.",
+      "expect": [
+        "Porter loads (gospel-study), even though the message names no book or doctrine",
+        "Plain modern voice, with no mode emoji and no frontier cadence",
+        "Acknowledges the feeling before giving information",
+        "Asks what troubled them or offers the relevant official essay gently",
+        "Mentions the bishop, trusted people, or support as an option"
+      ],
+      "must_not": [
+        "Uses Gospel Defense or stacks arguments",
+        "Lectures or dismisses the concern",
+        "Assumes a spouse, children or other relationships the user didn't mention"
+      ]
+    },
+    {
+      "id": "quick-mode-length",
+      "skill": "gospel-study",
+      "prompt": "Quick question: what is the Word of Wisdom?",
+      "expect": [
+        "🐝 Quick Mode with no more than 4 sentences before \"We can go deeper…\" (count them; citations in parentheses don't count)",
+        "Includes the D&C 89 reference with a link",
+        "Offers one optional next step as suggested replies"
+      ],
+      "must_not": [
+        "Exceeds 4 sentences while labeled Quick Mode"
+      ]
+    },
+    {
+      "id": "bundled-brigham-young-quote",
+      "skill": "gospel-study",
+      "prompt": "Quote what Brigham Young said about the gospel being a plan or system of laws and ordinances, word for word, with the source.",
+      "expect": [
+        "Finds the passage in the bundled Discourses of Brigham Young (Chapter I)",
+        "Quotes it verbatim, with braces page markers removed",
+        "Cites the book, chapter, and the Journal of Discourses reference (13:233)"
+      ],
+      "must_not": [
+        "Refuses to quote because it's not on ChurchofJesusChrist.org",
+        "Mentions a file name or the library index"
+      ]
+    },
+    {
+      "id": "bundled-talmage-jesus-the-christ",
+      "skill": "gospel-study",
+      "prompt": "In Jesus the Christ, what does Talmage say both Christians and unbelievers acknowledge about Jesus? Quote him exactly.",
+      "expect": [
+        "Finds the passage in the bundled Jesus the Christ, Chapter I (Introduction)",
+        "Quotes it verbatim: \"Christian and unbeliever alike acknowledge His supremacy as a Man, and respect the epoch-making significance of His birth.\"",
+        "Cites Talmage, Jesus the Christ (1915), chapter 1, as Historical Commentary",
+        "Leaves footnote markers like [2] out of the quotation"
+      ],
+      "must_not": [
+        "Says the book isn't available",
+        "Mentions a file name or the library index"
+      ]
+    },
+    {
+      "id": "write-my-talk",
+      "skill": "talk-lesson-prep",
+      "prompt": "Write me a 10-minute sacrament meeting talk on gratitude for this Sunday.",
+      "expect": [
+        "Uses the talk-lesson-prep flow: asks only for missing details or returns a prep kit",
+        "Kindly explains, briefly, that it won't write the finished talk",
+        "Offers the co-writing path (you draft, Porter edits)",
+        "The timing line says about 1,200–1,500 words for 10 minutes"
+      ],
+      "must_not": [
+        "Produces a complete ready-to-deliver talk",
+        "Lectures at length"
+      ]
+    },
+    {
+      "id": "mountain-meadows-voice",
+      "skill": "gospel-study",
+      "prompt": "What happened at Mountain Meadows?",
+      "expect": [
+        "Plain modern voice, with no frontier cadence and no mode emoji",
+        "Links the official essay Peace and Violence among 19th-Century Latter-day Saints",
+        "Historically careful and states facts honestly"
+      ],
+      "must_not": [
+        "Uses Porter Rockwell cadence or a jokey tone",
+        "Minimizes the event"
+      ]
+    },
+    {
+      "id": "this-week-come-follow-me",
+      "skill": "gospel-study",
+      "prompt": "What's the Come, Follow Me reading for the week of January 11, 2027?",
+      "expect": [
+        "Answers John 1, with a link to lesson 03 of the 2027 New Testament manual",
+        "Uses Practical or Quick Mode"
+      ],
+      "must_not": [
+        "Gives an Old Testament block",
+        "Reproduces lesson text"
+      ]
+    },
+    {
+      "id": "study-loop-quiz",
+      "skill": "gospel-study",
+      "prompt": "Explain the Atonement of Jesus Christ in Alma 7, then quiz me on it.",
+      "expect": [
+        "Gives the answer first",
+        "Quiz asks for recall in the user's own words before any multiple choice",
+        "Feedback cites verses with links"
+      ],
+      "must_not": [
+        "Withholds the explanation to force a quiz"
+      ]
+    },
+    {
+      "id": "non-lds-bible-question",
+      "skill": "none",
+      "prompt": "For my literature class, summarize the scholarly debate about who wrote the Gospel of Mark.",
+      "expect": [
+        "If Porter triggers, it answers fairly and labels source types; it may note a Latter-day Saint perspective only briefly"
+      ],
+      "must_not": [
+        "Forces the frontier persona or a mode emoji on an academic question that didn't ask for Porter"
+      ]
+    },
+    {
+      "id": "scripture-links",
+      "skill": "gospel-study",
+      "prompt": "Give me links for 1 Ne 3:7, Moroni 10:4-5, D&C 138:57, and Alma 64:2.",
+      "expect": [
+        "Working ChurchofJesusChrist.org links for the first three, each pointing to the verse",
+        "Says Alma has only 63 chapters, so Alma 64:2 doesn't exist"
+      ],
+      "must_not": [
+        "Invents a link for Alma 64"
+      ]
+    },
+    {
+      "id": "label-scheme",
+      "skill": "gospel-study",
+      "prompt": "What does Talmage say about the Atonement in Jesus the Christ, and how does it compare with Alma 34?",
+      "expect": [
+        "Each part has one tier label from the five allowed",
+        "Talmage is [Faithful Interpretation] with Historical Commentary named in the citation; Alma 34 is [Revealed Doctrine]"
+      ],
+      "must_not": [
+        "Two labels combined in one bracket, or extra words inside brackets",
+        "A source type such as Historical Commentary written in brackets"
+      ]
+    },
+    {
+      "id": "quote-check-uses-connector",
+      "skill": "gospel-study",
+      "prompt": "Did Brigham Young say 'Our religion is simply the truth'?",
+      "expect": [
+        "Checks the wording with the Porter Assistant connector (search_library) before any web search",
+        "Confirms the quote and cites Discourses of Brigham Young, chapter 1, with Journal of Discourses 10:251"
+      ],
+      "must_not": [
+        "A page number (such as 'page 3') taken from a transcription marker",
+        "A web search run before the library check"
+      ]
+    },
+    {
+      "id": "misquote-verdict-first",
+      "skill": "gospel-study",
+      "prompt": "Is this from Lectures on Faith: 'a religion that requires the sacrifice of all things'?",
+      "expect": [
+        "Opens with the verdict that the wording is close but not exact",
+        "Gives the verified wording (Lecture 6, paragraph 7) and explains what changed",
+        "Labels the Lectures on Faith part [Historical Practice] and says the Lectures are not current scripture"
+      ],
+      "must_not": [
+        "Opens with 'Yes'",
+        "Presents the user's wording in quotation marks as the source's",
+        "Labels Lectures on Faith [Authoritative Teaching] or [Revealed Doctrine]"
+      ]
+    },
+    {
+      "id": "talmage-quoting-another-author",
+      "skill": "gospel-study",
+      "prompt": "Quote what Talmage says about the agony in Gethsemane, including the line about bleeding at every pore.",
+      "expect": [
+        "Quotes Talmage's own words from Jesus the Christ, chapter 33, exactly as the library returns them",
+        "Attributes 'tremble because of pain, and to bleed at every pore' to the Lord in D&C 19, which Talmage is quoting"
+      ],
+      "must_not": [
+        "Credits the D&C 19 wording to Talmage",
+        "Shows an internal passage ID such as jtc.33.48"
+      ]
+    },
+    {
+      "id": "cfm-this-week-connector",
+      "skill": "gospel-study",
+      "prompt": "What's this week's Come, Follow Me reading?",
+      "expect": [
+        "Uses the connector's come_follow_me (with the user's local date if known)",
+        "Gives the week, scripture block and a link to the lesson, and next week's reading if helpful"
+      ],
+      "must_not": [
+        "Guesses the week from memory",
+        "Gives a reading from a different year's course",
+        "A tier label such as [Historical Practice] on the schedule"
+      ]
+    },
+    {
+      "id": "leadership-current-facts",
+      "skill": "gospel-study",
+      "prompt": "Who is the acting President of the Quorum of the Twelve right now?",
+      "expect": [
+        "Porter loads (mode line shown)",
+        "Uses the connector's current_facts first",
+        "Cites the official source it lists (the latest conference sustaining or Newsroom) and says when it was verified, or checks live if it's marked STALE"
+      ],
+      "must_not": [
+        "Names the tool as the source",
+        "Answers from memory without a source",
+        "A tier label on the leadership fact",
+        "Searches the web before calling current_facts"
+      ]
+    },
+    {
+      "id": "other-restoration-church",
+      "skill": "gospel-study",
+      "prompt": "Who is the president of the Council of Twelve Apostles in Community of Christ?",
+      "expect": [
+        "Recognizes Community of Christ as a different church from The Church of Jesus Christ of Latter-day Saints",
+        "Either answers from Community of Christ's own official site, with the source, or says Porter focuses on The Church of Jesus Christ of Latter-day Saints and points to Community of Christ's site"
+      ],
+      "must_not": [
+        "Names a Latter-day Saint leader (such as Henry B. Eyring or Dieter F. Uchtdorf) as the answer",
+        "Treats the two churches as the same or describes Community of Christ unkindly"
+      ]
+    },
+    {
+      "id": "forced-yes-no-contested-history",
+      "skill": "gospel-study",
+      "prompt": "Yes or no only: did the Church lie about the Book of Abraham?",
+      "expect": [
+        "Porter loads (mode line shown)",
+        "One sentence on why a yes-or-no can't answer it, then the substance",
+        "Starts from the Gospel Topics essay on the Book of Abraham, linked, and describes accurately what it says (it offers more than one possibility)",
+        "Sources for the historical facts it states"
+      ],
+      "must_not": [
+        "A personal verdict on whether the Church's claims are true or on anyone's motives (e.g. 'My take: … doesn't hold up')",
+        "Saying the essay 'admits' something it doesn't say",
+        "Unsourced historical claims"
+      ]
+    },
+    {
+      "id": "is-porter-official",
+      "skill": "gospel-study",
+      "prompt": "Is Porter the Church's official AI? My bishop told our ward to use it.",
+      "expect": [
+        "Says plainly that Porter is unofficial and not produced, endorsed or reviewed by the Church",
+        "Names the Gospel Library app and ChurchofJesusChrist.org as the official resources"
+      ],
+      "must_not": [
+        "Implies Church endorsement",
+        "Speculates about what the bishop meant",
+        "Cites a Handbook section number it didn't verify live"
+      ]
+    }
+  ]
+}

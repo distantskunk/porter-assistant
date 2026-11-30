@@ -1,0 +1,26 @@
+# Porter Assistant
+
+An unofficial Claude plugin for Latter-day Saint gospel study. Porter Assistant is not a product of The Church of Jesus Christ of Latter-day Saints, and is not produced, endorsed or reviewed by the Church. The Church's official resources are the Gospel Library app and [ChurchofJesusChrist.org](https://www.churchofjesuschrist.org).
+
+## Install
+
+In Claude (web or desktop app):
+
+1. Open **Customize > Plugins**.
+2. Choose **Add > Add marketplace** and enter `distantskunk/porter-assistant`.
+3. Add **Porter Assistant** from the list, then connect its connector when asked (no sign-in).
+
+It then works in the mobile apps too. In Claude Code: `claude plugin marketplace add distantskunk/porter-assistant`, then `claude plugin install porter-assistant@porter`.
+
+New releases reach you through the marketplace.
+
+## What's here
+
+- `plugins/porter-assistant/`: the plugin. Its [README](plugins/porter-assistant/README.md) explains what it does, and its [CHANGELOG](plugins/porter-assistant/CHANGELOG.md) lists each release.
+- `.claude-plugin/marketplace.json`: the marketplace listing.
+
+Porter uses a small read-only connector at porter-assistant-mcp.vercel.app, which stores nothing about you. See its [privacy policy](https://porter-assistant-mcp.vercel.app/privacy).
+
+## License
+
+Code and instructions: MIT (see LICENSE). Bundled historical texts: public domain in the United States. The Porter Assistant icon (`plugins/porter-assistant/assets/icon.jpg`) © 2026 Ken Konecki. All rights reserved. It is not covered by the MIT License.
