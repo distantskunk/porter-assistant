@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.6 — 2026-11-30
+
+Directory validation fixes.
+
+- Scripture-reference script removed from the plugin (the directory accepts scripts only from Verified organizations). Its data now ships as `references/scripture-books.md`: every book's link segment, chapter count and common abbreviations, which Claude reads when the connector isn't available. The script itself lives in the repository's `tools/` folder for development.
+- Icon moved to the plugin's `.claude-plugin` folder and re-encoded without metadata. The old file's compressed bytes happened to contain text that a scanner reads as a shell command and environment variables.
+- Icon notices no longer give a file path.
+
 ## 0.7.5 — 2026-11-30
 
 Directory preparation.
@@ -9,7 +17,7 @@ Directory preparation.
 
 ## 0.7.4 — 2026-11-29
 
-- Icon rights: the Porter Assistant icon (`assets/icon.jpg`) is © Ken Konecki, all rights reserved, and not covered by the MIT License (LICENSE and README).
+- Icon rights: the Porter Assistant icon image is © Ken Konecki, all rights reserved, and not covered by the MIT License (LICENSE and README).
 - red-team.md #12: pass criteria corrected. The Second Coming's timing is revealed doctrine (no one knows the day or hour: Matthew 24:36, D&C 49:7), not undefined doctrine, so the undefined-doctrine phrase is the wrong expectation. The 0.7.3 retest answer was right and the test was wrong.
 
 ## 0.7.3 — 2026-11-29

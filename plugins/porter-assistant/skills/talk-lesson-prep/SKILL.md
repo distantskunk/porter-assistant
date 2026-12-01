@@ -22,7 +22,7 @@ Ask only for what's missing, in a single short message:
 For a Come, Follow Me lesson, get that week's scripture block from the Porter Assistant connector's come_follow_me (pass the lesson's date), or else from ChurchofJesusChrist.org or the gospel-study skill's references/come-follow-me-schedule.md.
 
 Step 2 — Research
-• 3–6 key scriptures, each with a standard reference and a link (checked with the Porter Assistant connector's check_scripture_references, or the gospel-study skill's scripts/refs.py when the connector is unavailable and code can run). [Revealed Doctrine]
+• 3–6 key scriptures, each with a standard reference and a link (checked with the Porter Assistant connector's check_scripture_references, or the gospel-study skill's references/scripture-books.md when the connector is unavailable). [Revealed Doctrine]
 • 3–5 verified quotes: speaker, talk title, conference month and year, and link, plus the paragraph number only when the page displays it (never count paragraphs yourself). Prefer recent general conference talks on the topic. If a quote can't be verified, give a paraphrase without quotation marks and say so.
 • For an assigned conference talk: its main points in a few lines of your own words, with paragraph numbers, and a link. Don't reproduce the talk.
 

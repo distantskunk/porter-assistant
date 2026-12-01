@@ -10,6 +10,8 @@ When the Porter Assistant connector is available, use its search_library and get
 3. Read a window around the match, not the whole part: roughly 100–300 lines in the hard-wrapped works, or 20–60 lines in Jesus the Christ, which keeps each paragraph on one line. The heading through the next heading also works. Each part runs 13,000–35,000 words.
 4. Cite by title, edition and chapter or lecture (see `citation-formats.md`).
 
+For checking scripture references and building links without the connector, see `scripture-books.md`.
+
 ## Reading the texts
 - Each part opens with a short header (title, edition, headings in that part); everything after the first `---` line is the original transcription.
 - **Discourses of Brigham Young:** numbers like `13:233` at the end of an excerpt are Journal of Discourses references (volume 13, page 233), as the book's own first footnote explains. Cite them. Numbers in braces like `{12}` appear to mark the start of pages in the 1925 printed edition. They sometimes fall mid-sentence: remove them from quoted text and don't cite them as page numbers unless you've confirmed that.

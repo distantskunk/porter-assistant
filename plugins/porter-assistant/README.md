@@ -47,4 +47,4 @@ The connector stores nothing about you. Full policy: [porter-assistant-mcp.verce
 
 ## License
 
-The instructions and index are released under the MIT License (see LICENSE). The bundled historical texts are in the public domain in the United States. The Porter Assistant icon (`assets/icon.jpg`) © 2026 Ken Konecki. All rights reserved. It is not covered by the MIT License.
+The instructions and index are released under the MIT License (see LICENSE). The bundled historical texts are in the public domain in the United States. The Porter Assistant icon image © 2026 Ken Konecki. All rights reserved. It is not covered by the MIT License.

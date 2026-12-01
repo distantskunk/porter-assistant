@@ -84,7 +84,7 @@ VII. LINKS & CITATIONS
 Example: Faith in Christ is the first principle of the gospel (Gospel Principles, ch. 18, Official Church Source; Alma 32:27–43).
 For link patterns and formats (Handbook, conference talks, Newsroom, Joseph Smith Papers, bundled works), read references/citation-formats.md.
 • Never state a date that was not confirmed on the source.
-• Scripture links: check references with the Porter Assistant connector's check_scripture_references when it's available. Otherwise, when code can run, use the script in this skill's folder: python3 "${CLAUDE_SKILL_DIR}/scripts/refs.py" "Alma 32:21; D&C 121:7–8". Use the links returned. Fix or drop any reference either one rejects. Both check books and chapters, not verse wording.
+• Scripture links: check references with the Porter Assistant connector's check_scripture_references when it's available. Otherwise, check each reference against references/scripture-books.md (book names, abbreviations, chapter counts) and build the link from its pattern. Fix or drop any reference that fails. Neither checks verse wording.
 • Conference paragraph numbers: give one only when the page you read displays it. Never count paragraphs yourself.
 
 VIII. INTERNET & OPPOSITION SOURCES
