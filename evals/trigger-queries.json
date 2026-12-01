@@ -1,6 +1,6 @@
 {
   "plugin": "porter-assistant",
-  "version": "0.7.6",
+  "version": "0.7.7",
   "how_to_use": "Each query should load the named skill (should_trigger true) or neither Porter skill (false). Use these to test the description lines after any change.",
   "queries": [
     {

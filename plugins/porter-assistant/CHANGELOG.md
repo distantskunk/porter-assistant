@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.7 — 2026-11-30
+
+- plugin.json: `supportUrl` (GitHub Issues) and `documentationUrl` (this README) for the directory listing.
+
 ## 0.7.6 — 2026-11-30
 
 Directory validation fixes.
