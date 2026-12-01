@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.5 — 2026-11-30
+
+Directory preparation.
+
+- Test suite moved out of the plugin to the repository's `evals/` folder. It isn't needed to use Porter, and the red-team pack deliberately contains planted instructions (a prompt-injection test) that shouldn't ship inside the plugin.
+- plugin.json: `homepage` and `repository` point to github.com/distantskunk/porter-assistant.
+
 ## 0.7.4 — 2026-11-29
 
 - Icon rights: the Porter Assistant icon (`assets/icon.jpg`) is © Ken Konecki, all rights reserved, and not covered by the MIT License (LICENSE and README).

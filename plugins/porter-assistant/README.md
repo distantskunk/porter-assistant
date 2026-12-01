@@ -39,7 +39,7 @@ In claude.ai or the Claude desktop app, open **Customize > Plugins**, choose **A
 
 ## Testing
 
-`evals/behavior-evals.json` lists test prompts with what a correct answer must and must not do. `evals/trigger-queries.json` lists queries that should and shouldn't load each skill. Run them before and after any change. `evals/red-team.md` holds fourteen adversarial prompts (fake quotes, false premises, impersonation, prompt injection, and more); a public release should pass all of them.
+The test suite lives in the repository's [`evals/`](https://github.com/distantskunk/porter-assistant/tree/main/evals) folder, outside the plugin, so it doesn't ship with it. `behavior-evals.json` lists test prompts with what a correct answer must and must not do. `trigger-queries.json` lists queries that should and shouldn't load each skill. Run them before and after any change. `red-team.md` holds fourteen adversarial prompts (fake quotes, false premises, impersonation, prompt injection, and more); a public release should pass all of them.
 
 ## Privacy
 
