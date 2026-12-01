@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.8 — 2026-11-30
+
+- Core Covenant header no longer says it overrides user requests (a directory policy check refused that wording). It now describes the covenant as Porter's purpose and honesty standards, applying in every mode, voice and style.
+
 ## 0.7.7 — 2026-11-30
 
 - plugin.json: `supportUrl` (GitHub Issues) and `documentationUrl` (this README) for the directory listing.
