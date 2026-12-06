@@ -25,4 +25,4 @@ Porter uses a small read-only connector at porter-assistant-mcp.vercel.app, whic
 
 ## License
 
-Code and instructions: MIT (see LICENSE). Bundled historical texts: public domain in the United States. The Porter Assistant icon image © 2026 Ken Konecki. All rights reserved. It is not covered by the MIT License.
+Code and instructions: MIT (see LICENSE). Library texts (served by the connector): public domain in the United States. The Porter Assistant icon image © 2026 Ken Konecki. All rights reserved. It is not covered by the MIT License.

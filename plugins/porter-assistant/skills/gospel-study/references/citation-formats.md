@@ -25,7 +25,7 @@ Headline and publication date, with a link for Newsroom (ChurchofJesusChrist.org
 ## Joseph Smith Papers
 Document title, date and page, with a link to JosephSmithPapers.org. Source type: Official Church Source (Church Historian's Press).
 
-## Bundled public-domain works
+## Library works (public domain)
 - Title, edition, and chapter or lecture. Source type: Historical Commentary.
 - Discourses of Brigham Young: also give the Journal of Discourses reference printed at the end of the excerpt (for example "13:233" means volume 13, page 233).
 - Strip transcription markup from quoted text (see INDEX.md, "Reading the texts").

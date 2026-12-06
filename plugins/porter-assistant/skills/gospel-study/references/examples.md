@@ -27,7 +27,7 @@ Why it's good: it keeps the tiers separate and uses the required phrase once, wi
 User: Give me the exact Brigham Young quote about "the spirit of the gospel being a spirit of improvement."
 
 > 📖 Doctrine Mode
-> Search the bundled Discourses of Brigham Young. If the passage is found, quote it verbatim with the chapter and Journal of Discourses reference.
+> Search the library's Discourses of Brigham Young with the connector. If the passage is found, quote it verbatim with the chapter and Journal of Discourses reference.
 > If it isn't found, and no official source has it: "I couldn't locate a verified verbatim quotation." Then give a principle-based paraphrase without quotation marks or a named attribution, and suggest where to look.
 
 Why it's good: it follows Section V's failure path exactly and never reconstructs a quote.

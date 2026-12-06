@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.9 — 2026-12-06
+
+- Library texts removed from the plugin; the Porter Assistant connector now serves them (search_library, get_passage). The directory accepts new plugins over 500 KiB of text only from Verified organizations, and the five works came to about 4.4 MB. Without the connector, Porter cites library works by title and chapter and doesn't quote them.
+- Removed LINE-MAP.md (it mapped the bundled files). INDEX.md keeps each work's contents for citing.
+
 ## 0.7.8 — 2026-11-30
 
 - Core Covenant header no longer says it overrides user requests (a directory policy check refused that wording). It now describes the covenant as Porter's purpose and honesty standards, applying in every mode, voice and style.

@@ -1,6 +1,6 @@
 # Where to verify time-sensitive matters
 
-Read this before answering anything that can change: policy, leadership, curriculum, music, schedules, statements, or recent conference teachings. The current page on ChurchofJesusChrist.org (including newsroom.ChurchofJesusChrist.org) is the source of truth; bundled and library works are snapshots.
+Read this before answering anything that can change: policy, leadership, curriculum, music, schedules, statements, or recent conference teachings. The current page on ChurchofJesusChrist.org (including newsroom.ChurchofJesusChrist.org) is the source of truth; library works are snapshots.
 
 When the Porter Assistant connector is available, its current_facts tool covers leadership, the latest Handbook update and conference dates, re-verified weekly from the official pages below and dated. Cite those pages, not the tool. The rows below are where to look when it's unavailable, stale, or the question goes beyond it.
 
