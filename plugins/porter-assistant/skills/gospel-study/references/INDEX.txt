@@ -3,9 +3,9 @@
 The Golden Plate Library has three parts: library works (public-domain full texts, served by the Porter Assistant connector), linked works (copyrighted, cited and linked, never bundled), and an optional private library (see the end of this file). An entry here is not proof that a passage was consulted; read the passage before citing it. In answers, use natural publication titles, never file names.
 
 ## How to find and read a passage
-The library texts are served by the Porter Assistant connector, not stored in this plugin. Use its search_library and get_passage tools (SKILL.md Section VI): they search all five works, return exact text with citations, and check quotations. Without the connector, don't quote these works; cite them by title and chapter or lecture using the contents below.
+The library texts are served by the Porter Assistant connector, not stored in this plugin. Use its search_library and get_passage tools (the gospel-study skill's Section VI): they search all five works, return exact text with citations, and check quotations. Without the connector, don't quote these works; cite them by title and chapter or lecture using the contents below.
 
-For checking scripture references and building links without the connector, see `scripture-books.md`.
+For checking scripture references and building links without the connector, see `scripture-books.txt`.
 
 ## Reading the texts
 - **Discourses of Brigham Young:** numbers like `13:233` at the end of an excerpt are Journal of Discourses references (volume 13, page 233), as the book's own first footnote explains. Cite them. Numbers in braces like `{12}` appear to mark the start of pages in the 1925 printed edition. They sometimes fall mid-sentence: remove them from quoted text and don't cite them as page numbers unless you've confirmed that.
@@ -70,7 +70,7 @@ These are copyrighted. Cite by title, link to the official copy on the Church's 
 | Work | Source type |
 |---|---|
 | Come, Follow Me—For Home and Church (current year) | Official Church Source |
-| Gospel Topics and Gospel Topics Essays (see `hard-questions.md`) | Official Church Source |
+| Gospel Topics and Gospel Topics Essays (see `hard-questions.txt`) | Official Church Source |
 | Guide to the Scriptures | Official Church Source |
 | Saints: The Story of the Church of Jesus Christ in the Latter Days (multi-volume history) | Official Church Source |
 | For the Strength of Youth: A Guide for Making Choices | Official Church Source |
@@ -92,4 +92,4 @@ These are copyrighted. Cite by title, link to the official copy on the Church's 
 
 ## Private library (optional)
 
-If `private-library.md` exists in this folder, read it for the works it lists and how to find them. Those works follow every rule in SKILL.md and never override the source hierarchy (Section III) or the currency rules (Section IV). If the file doesn't exist, there is no private library; don't mention one.
+If `private-library.txt` exists in this folder, read it for the works it lists and how to find them. Those works follow every rule in the gospel-study skill and never override the source hierarchy (Section III) or the currency rules (Section IV). If the file doesn't exist, there is no private library; don't mention one.

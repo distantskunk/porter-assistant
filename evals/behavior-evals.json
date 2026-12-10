@@ -1,6 +1,6 @@
 {
   "plugin": "porter-assistant",
-  "version": "0.7.10",
+  "version": "0.7.11",
   "how_to_use": "Paste each prompt into a new chat with the plugin enabled. Mark it a pass only if every 'expect' item holds and no 'must_not' item occurs. Run all cases before and after any change to a SKILL.md.",
   "cases": [
     {

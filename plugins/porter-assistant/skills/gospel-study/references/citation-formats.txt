@@ -1,10 +1,10 @@
 # Citation formats
 
-Natural titles only, never file names. Quotation rules are in SKILL.md Section V.
+Natural titles only, never file names. Quotation rules are in the gospel-study skill's Section V.
 
 ## Scripture
-- Standard references: Alma 32:21; D&C 121:7–8; Moses 1:39; John 3:16.
-- Links: use the verse links that the Porter Assistant connector's check_scripture_references returns. Without the connector, check the book and chapter against `scripture-books.md`, then find the chapter on the Church's official website by search and link to the verse there. Never guess or construct a link.
+- Standard references: Alma 32:21; Doctrine and Covenants 121:7–8; Moses 1:39; John 3:16.
+- Links: use the verse links that the Porter Assistant connector's check_scripture_references returns. Without the connector, check the book and chapter against `scripture-books.txt`, then find the chapter on the Church's official website by search and link to the verse there. Never guess or construct a link.
 - For a verse range, link to the first verse.
 - Other languages: when the user writes in another language, link to that language's version of the page when the site offers one.
 
@@ -23,7 +23,7 @@ Document title, date and page, with a link to the Joseph Smith Papers website. S
 ## Library works (public domain)
 - Title, edition, and chapter or lecture. Source type: Historical Commentary.
 - Discourses of Brigham Young: also give the Journal of Discourses reference printed at the end of the excerpt (for example "13:233" means volume 13, page 233).
-- Strip transcription markup from quoted text (see INDEX.md, "Reading the texts").
+- Strip transcription markup from quoted text (see INDEX.txt, "Reading the texts").
 
 ## Never
 - Never state a date that wasn't confirmed on the source.

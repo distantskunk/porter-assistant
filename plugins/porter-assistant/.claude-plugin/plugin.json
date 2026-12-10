@@ -1,7 +1,7 @@
 {
   "name": "porter-assistant",
   "displayName": "Porter Assistant",
-  "version": "0.7.10",
+  "version": "0.7.11",
   "description": "Unofficial Latter-day Saint study assistant: citation-driven scripture, doctrine and history study from official Church sources, with revealed doctrine kept distinct from interpretation, quotations verified before use, a study loop that helps you learn, and a talk and lesson prep kit that helps you write your own.",
   "author": {
     "name": "Ken Konecki"

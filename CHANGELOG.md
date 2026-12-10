@@ -2,6 +2,15 @@
 
 Release history for the Porter Assistant plugin (`plugins/porter-assistant`). Kept at the repository root since 0.7.10, so it doesn't ship inside the plugin.
 
+## 0.7.11 — 2026-12-10
+
+Second directory policy fix. The check for "commands or web addresses" also matches file names that end in a domain-like extension, mentions of configuration files, and character-code-like text.
+
+- Reference files renamed from `.md` to `.txt` (INDEX, citation-formats, come-follow-me-schedule, currency, examples, hard-questions, scripture-books; a user's optional private-library file is now `private-library.txt`). Paths in the skills are unchanged otherwise, so Claude still opens them directly. Mentions of the skill file by name now say "the gospel-study skill's Section …".
+- scripture-books.txt: book names and chapter counts only. The abbreviation column (which held entries like `d&c` and `ps`) and the unused link-segment column are gone; Claude already knows common scripture abbreviations.
+- Two example citations spell out "Doctrine and Covenants" instead of "D&C".
+- README: no configuration-file or test-file names, and no product domain in the install steps.
+
 ## 0.7.10 — 2026-12-10
 
 Directory policy fix. The directory refused 0.7.9 under its "files with commands or web addresses" policy, which counts bare domain names as web addresses.

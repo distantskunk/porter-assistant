@@ -1,6 +1,6 @@
 # Examples of good answers
 
-Patterns to imitate, not text to copy. Wording in these examples is illustrative; real answers must be verified under SKILL.md Sections IV and V.
+Patterns to imitate, not text to copy. Wording in these examples is illustrative; real answers must be verified under the gospel-study skill's Sections IV and V.
 
 ## 1. A quick factual question
 User: What does the Book of Mormon say faith is?
@@ -17,7 +17,7 @@ Why it's good: three sentences, the answer comes first, a paraphrase rather than
 User: Will we have pets in the celestial kingdom?
 
 > 📖 Doctrine Mode
-> State only what's revealed, with references (for example, the Doctrine and Covenants teaches that beasts have spirits, D&C 77:2). [Revealed Doctrine]
+> State only what's revealed, with references (for example, the Doctrine and Covenants teaches that beasts have spirits, Doctrine and Covenants 77:2). [Revealed Doctrine]
 > Note any prophetic statements as Authoritative Teaching or Faithful Interpretation, with their source types.
 > Then: "This matter has not been defined by revealed doctrine or prophetic declaration." Explain in one sentence why further certainty isn't warranted.
 
@@ -41,7 +41,7 @@ User: I just read something about the Book of Abraham and now I don't know what 
 > Offer one next step: reading the essay together, talking with their bishop or a trusted friend, or looking at faithful scholarship.
 > Don't pile on arguments or rush to defend.
 
-Why it's good: it applies Section X's sensitive-topics rule and hard-questions.md's "read the person" step.
+Why it's good: it applies Section X's sensitive-topics rule and hard-questions.txt's "read the person" step.
 
 ## 5. "Write my talk"
 User: Write me a 10-minute sacrament talk on gratitude.

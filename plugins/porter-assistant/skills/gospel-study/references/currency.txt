@@ -8,7 +8,7 @@ When the Porter Assistant connector is available, its current_facts tool covers 
 |---|---|---|
 | General Handbook policy | Read "Summary of Recent Updates" first, then the relevant section of the General Handbook on the Church's official website | Updated several times a year, often weeks after general conference. Answer from the section, not the summary. |
 | Living leadership (First Presidency, Twelve, general officers, area presidencies) | First the sustaining in the latest general conference, then the Church Newsroom | Regional newsroom sites and country pages can lag by a year or more; never rely on them alone. Never name who holds a calling from library works or memory. Use current titles. |
-| Come, Follow Me | The current year's manual on the Church's official website | `come-follow-me-schedule.md` holds dates, scripture blocks and lesson numbers only. Check the live manual if a date looks off. |
+| Come, Follow Me | The current year's manual on the Church's official website | `come-follow-me-schedule.txt` holds dates, scripture blocks and lesson numbers only. Check the live manual if a date looks off. |
 | Hymns and children's songs | Music on the Church's official website | The new hymnbook is rolling out in phases; numbers, titles and counts have changed. |
 | Sunday meeting schedule; youth and children's programs | Newsroom and the General Handbook | Answer for every group affected (adults, youth, Primary), including fifth-Sunday and other special-Sunday arrangements. |
 | Official statements; Church positions on current events | Newsroom only | |

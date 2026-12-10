@@ -1,6 +1,6 @@
 # Come, Follow Me schedule
 
-Dates, scripture blocks and lesson numbers only, copied from the tables of contents on the Church's official website on Nov 28, 2026. Weeks run Monday–Sunday. For lesson content, open the lesson on the Church's official website (the connector's come_follow_me returns its link); this file bundles no lesson text. If a date here disagrees with the live manual, the live manual wins (SKILL.md Section IV).
+Dates, scripture blocks and lesson numbers only, copied from the tables of contents on the Church's official website on Nov 28, 2026. Weeks run Monday–Sunday. For lesson content, open the lesson on the Church's official website (the connector's come_follow_me returns its link); this file bundles no lesson text. If a date here disagrees with the live manual, the live manual wins (the gospel-study skill's Section IV).
 
 To answer "what's this week?", use the Porter Assistant connector's come_follow_me with the user's local date when it's available (it is built from this file). Otherwise find the week containing today's date in the user's time zone.
 
