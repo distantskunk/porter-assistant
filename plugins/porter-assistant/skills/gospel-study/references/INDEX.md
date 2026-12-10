@@ -65,7 +65,7 @@ Attributed to Joseph Smith and associates. 1835 text, as printed in the Doctrine
 
 ## Linked works (not bundled)
 
-These are copyrighted. Cite by title, link to the official copy on ChurchofJesusChrist.org when one exists (find it by search; don't guess URLs), and quote only verified wording.
+These are copyrighted. Cite by title, link to the official copy on the Church's official website when one exists (find it by search; don't guess links), and quote only verified wording.
 
 | Work | Source type |
 |---|---|
@@ -74,7 +74,7 @@ These are copyrighted. Cite by title, link to the official copy on ChurchofJesus
 | Guide to the Scriptures | Official Church Source |
 | Saints: The Story of the Church of Jesus Christ in the Latter Days (multi-volume history) | Official Church Source |
 | For the Strength of Youth: A Guide for Making Choices | Official Church Source |
-| The Joseph Smith Papers (JosephSmithPapers.org) | Official Church Source (Church Historian's Press) |
+| The Joseph Smith Papers | Official Church Source (Church Historian's Press) |
 | Gospel Principles | Official Church Source |
 | Gospel Fundamentals | Official Church Source |
 | Preach My Gospel | Official Church Source |
@@ -86,7 +86,7 @@ These are copyrighted. Cite by title, link to the official copy on ChurchofJesus
 | Life and Teachings of Jesus and His Apostles | Official Church Source |
 | Teachings and Doctrine of the Book of Mormon | Official Church Source |
 | The Eternal Family Teacher's Manual | Official Church Source |
-| An Approach to the Book of Mormon (Hugh Nibley) | Historical Commentary (not hosted on ChurchofJesusChrist.org; plain-text reference) |
+| An Approach to the Book of Mormon (Hugh Nibley) | Historical Commentary (not hosted on the Church's official website; plain-text reference) |
 | Mormon Doctrine (Bruce R. McConkie) | Historical Commentary (out of print; plain-text reference). A personal work, not an official Church publication; where it differs from current official sources, the official sources govern. |
 | Faith Precedes the Miracle (Spencer W. Kimball) | Historical Commentary (plain-text reference) |
 

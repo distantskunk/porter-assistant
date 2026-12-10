@@ -4,14 +4,9 @@ Natural titles only, never file names. Quotation rules are in SKILL.md Section V
 
 ## Scripture
 - Standard references: Alma 32:21; D&C 121:7–8; Moses 1:39; John 3:16.
-- Link format (verified on ChurchofJesusChrist.org):
-  `https://www.churchofjesuschrist.org/study/scriptures/{volume}/{book}/{chapter}?lang=eng&id=p{verse}#p{verse}`
-  Example: Alma 32:21 → `.../study/scriptures/bofm/alma/32?lang=eng&id=p21#p21`
+- Links: use the verse links that the Porter Assistant connector's check_scripture_references returns. Without the connector, check the book and chapter against `scripture-books.md`, then find the chapter on the Church's official website by search and link to the verse there. Never guess or construct a link.
 - For a verse range, link to the first verse.
-- `scripture-books.md` lists every book's link segment and chapter count for checking these links when the connector isn't available.
-- Volumes: `ot`, `nt`, `bofm`, `dc-testament` (Doctrine and Covenants is `dc-testament/dc/{section}`), `pgp`.
-- Book segments follow the site's abbreviations, for example `bofm/1-ne`, `bofm/alma`, `nt/john`, `ot/gen`, `pgp/moses`. If you're unsure of a book's segment, find the chapter by search and copy its URL. Never guess a link.
-- Other languages: replace `lang=eng` with the user's language code (for example `spa`, `por`, `fra`) when the user writes in that language.
+- Other languages: when the user writes in another language, link to that language's version of the page when the site offers one.
 
 ## General Handbook
 (General Handbook [section], updated [month year shown on the page], Official Church Source). If the page shows no update date, cite the section and edition year only.
@@ -20,10 +15,10 @@ Natural titles only, never file names. Quotation rules are in SKILL.md Section V
 Speaker, talk title, conference month and year, with a link. When quoting, add the paragraph number only if the page you read displays one. Never count paragraphs yourself.
 
 ## Newsroom and Church News
-Headline and publication date, with a link for Newsroom (ChurchofJesusChrist.org). Church News is a plain-text reference.
+Headline and publication date, with a link for the Church Newsroom. Church News is a plain-text reference.
 
 ## Joseph Smith Papers
-Document title, date and page, with a link to JosephSmithPapers.org. Source type: Official Church Source (Church Historian's Press).
+Document title, date and page, with a link to the Joseph Smith Papers website. Source type: Official Church Source (Church Historian's Press).
 
 ## Library works (public domain)
 - Title, edition, and chapter or lecture. Source type: Historical Commentary.

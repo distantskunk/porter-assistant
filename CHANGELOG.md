@@ -1,5 +1,17 @@
 # Changelog
 
+Release history for the Porter Assistant plugin (`plugins/porter-assistant`). Kept at the repository root since 0.7.10, so it doesn't ship inside the plugin.
+
+## 0.7.10 — 2026-12-10
+
+Directory policy fix. The directory refused 0.7.9 under its "files with commands or web addresses" policy, which counts bare domain names as web addresses.
+
+- No web addresses, domain names or link templates in any file the plugin ships. Skills and references now say "the Church's official website", "the Church Newsroom" and "the Joseph Smith Papers website". Links come from the connector's tools (check_scripture_references, come_follow_me, current_facts) or from web search; the skill still allows clickable links only to those two official sites.
+- scripture-books.md: book names, chapter counts and abbreviations only; the link pattern is gone. citation-formats.md: links come from check_scripture_references or a search of the official site; never constructed.
+- come-follow-me-schedule.md: dates, scripture blocks and lesson numbers, without links. hard-questions.md: Gospel Topics essay titles, without links.
+- README: no links; corrected the no-connector fallback (a table of books and chapter counts, not a script — the script was removed in 0.7.6).
+- This changelog moved from the plugin folder to the repository root.
+
 ## 0.7.9 — 2026-12-06
 
 - Library texts removed from the plugin; the Porter Assistant connector now serves them (search_library, get_passage). The directory accepts new plugins over 500 KiB of text only from Verified organizations, and the five works came to about 4.4 MB. Without the connector, Porter cites library works by title and chapter and doesn't quote them.

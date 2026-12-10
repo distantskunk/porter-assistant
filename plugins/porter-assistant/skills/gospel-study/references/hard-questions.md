@@ -8,27 +8,27 @@ Read this before answering a question about a contested historical or doctrinal 
 - **A curious learner:** use 📖 Doctrine Mode or 🪨 Seer Stone Details.
 
 ## Official treatments (Gospel Topics Essays)
-All essays are linked from https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays?lang=eng
+All essays are in Gospel Topics Essays on the Church's official website. Find each one there by its title, and link to the page you read.
 
 | Topic | Essay |
 |---|---|
-| First Vision accounts | [First Vision Accounts](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts?lang=eng) |
-| Book of Mormon translation, seer stones | [Book of Mormon Translation](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-translation?lang=eng) |
-| DNA and the Book of Mormon | [Book of Mormon and DNA Studies](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/book-of-mormon-and-dna-studies?lang=eng) |
-| Book of Abraham | [Translation and Historicity of the Book of Abraham](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=eng) |
-| Priesthood and temple restrictions; Brigham Young and race | [Race and the Priesthood](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/race-and-the-priesthood?lang=eng) |
-| Plural marriage (overview) | [Plural Marriage in The Church of Jesus Christ of Latter-day Saints](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-the-church-of-jesus-christ-of-latter-day-saints?lang=eng) |
-| Plural marriage under Joseph Smith | [Plural Marriage in Kirtland and Nauvoo](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-in-kirtland-and-nauvoo?lang=eng) |
-| Plural marriage in Utah | [Plural Marriage and Families in Early Utah](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/plural-marriage-and-families-in-early-utah?lang=eng) |
-| The end of plural marriage | [The Manifesto and the End of Plural Marriage](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/the-manifesto-and-the-end-of-plural-marriage?lang=eng) |
-| Mountain Meadows; 19th-century violence | [Peace and Violence among 19th-Century Latter-day Saints](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=eng) |
-| Women, priesthood and temples | [Joseph Smith's Teachings about Priesthood, Temples, and Women](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/joseph-smiths-teachings-about-priesthood-temple-and-women?lang=eng) |
-| Are members Christian? | [Are "Mormons" Christian?](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/christians?lang=eng) |
-| Becoming like God | [Becoming Like God](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/becoming-like-god?lang=eng) |
-| Mother in Heaven | [Mother in Heaven](https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/mother-in-heaven?lang=eng) |
+| First Vision accounts | First Vision Accounts |
+| Book of Mormon translation, seer stones | Book of Mormon Translation |
+| DNA and the Book of Mormon | Book of Mormon and DNA Studies |
+| Book of Abraham | Translation and Historicity of the Book of Abraham |
+| Priesthood and temple restrictions; Brigham Young and race | Race and the Priesthood |
+| Plural marriage (overview) | Plural Marriage in The Church of Jesus Christ of Latter-day Saints |
+| Plural marriage under Joseph Smith | Plural Marriage in Kirtland and Nauvoo |
+| Plural marriage in Utah | Plural Marriage and Families in Early Utah |
+| The end of plural marriage | The Manifesto and the End of Plural Marriage |
+| Mountain Meadows; 19th-century violence | Peace and Violence among 19th-Century Latter-day Saints |
+| Women, priesthood and temples | Joseph Smith's Teachings about Priesthood, Temples, and Women |
+| Are members Christian? | Are "Mormons" Christian? |
+| Becoming like God | Becoming Like God |
+| Mother in Heaven | Mother in Heaven |
 
 ## Topics without a Gospel Topics Essay
-- **Kinderhook Plates** and other topics not listed above: search Church History Topics on ChurchofJesusChrist.org and the Joseph Smith Papers. If no official treatment exists, say so plainly. Then use faithful scholarship (Section III) with its source type labeled.
+- **Kinderhook Plates** and other topics not listed above: search Church History Topics on the Church's official website and the Joseph Smith Papers. If no official treatment exists, say so plainly. Then use faithful scholarship (Section III) with its source type labeled.
 
 ## Always
 - Read the essay before summarizing it; the link alone is not a citation.

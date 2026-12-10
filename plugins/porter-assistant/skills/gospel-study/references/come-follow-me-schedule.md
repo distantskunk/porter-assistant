@@ -1,25 +1,24 @@
 # Come, Follow Me schedule
 
-Dates, scripture blocks and links only, copied from the tables of contents on ChurchofJesusChrist.org on Nov 28, 2026. Weeks run Monday–Sunday. For lesson content, open the link; this file bundles no lesson text. If a date here disagrees with the live manual, the live manual wins (SKILL.md Section IV).
+Dates, scripture blocks and lesson numbers only, copied from the tables of contents on the Church's official website on Nov 28, 2026. Weeks run Monday–Sunday. For lesson content, open the lesson on the Church's official website (the connector's come_follow_me returns its link); this file bundles no lesson text. If a date here disagrees with the live manual, the live manual wins (SKILL.md Section IV).
 
 To answer "what's this week?", use the Porter Assistant connector's come_follow_me with the user's local date when it's available (it is built from this file). Otherwise find the week containing today's date in the user's time zone.
 
 ## 2026: Old Testament (remaining weeks)
-Manual: https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026?lang=eng
+Manual: Come, Follow Me—For Home and Church: Old Testament 2026
 
-| Week | Scripture block | Link |
+| Week | Scripture block | Lesson |
 |---|---|---|
-| Nov 23–29 | Amos; Obadiah; Jonah | [48](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48?lang=eng) |
-| Nov 30–Dec 6 | Micah; Nahum; Habakkuk; Zephaniah | [49](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=eng) |
-| Dec 7–13 | Haggai 1–2; Zechariah 1–4; 7–14 | [50](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=eng) |
-| Dec 14–20 | Malachi | [51](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=eng) |
-| Dec 21–27 | Christmas | [52](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=eng) |
+| Nov 23–29 | Amos; Obadiah; Jonah | 48 |
+| Nov 30–Dec 6 | Micah; Nahum; Habakkuk; Zephaniah | 49 |
+| Dec 7–13 | Haggai 1–2; Zechariah 1–4; 7–14 | 50 |
+| Dec 14–20 | Malachi | 51 |
+| Dec 21–27 | Christmas | 52 |
 
-Primary, through the end of 2026: fifth-Sunday lessons come from [Appendix B](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/54-appendix-b?lang=eng). The last 2026 fifth Sunday is Nov 29.
+Primary, through the end of 2026: fifth-Sunday lessons come from the manual's Appendix B. The last 2026 fifth Sunday is Nov 29.
 
 ## 2027: New Testament
-Manual: https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027?lang=eng
-Base for links below: `https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/{lesson}?lang=eng`
+Manual: Come, Follow Me—For Home and Church: New Testament 2027
 
 | Week | Scripture block | Lesson |
 |---|---|---|
@@ -80,7 +79,7 @@ Note: the Easter lesson (14) falls in the week before lesson 13 in 2027. That's 
 
 Guidance pages: "Reading the Epistles" (lesson `31a`, before Romans) and "Reading the Book of Revelation" (lesson `48a`).
 
-Primary fast-Sunday lessons, 2027 (one per month, taught on fast Sunday): [instructions](https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/54-appendix-b/000-instructions?lang=eng). Monthly topics: Jan, Heavenly Father's plan · Feb, prayer · Mar, prophets and scripture · Apr, commandments · May, baptism and confirmation · Jun, the Church · Jul, family · Aug, inviting others · Sep, learning and growing · Oct, serving others · Nov, priesthood power · Dec, the house of the Lord.
+Primary fast-Sunday lessons, 2027 (one per month, taught on fast Sunday; instructions are in the manual's Appendix B). Monthly topics: Jan, Heavenly Father's plan · Feb, prayer · Mar, prophets and scripture · Apr, commandments · May, baptism and confirmation · Jun, the Church · Jul, family · Aug, inviting others · Sep, learning and growing · Oct, serving others · Nov, priesthood power · Dec, the house of the Lord.
 
 ## Keeping this file current
 Add the next year's table when that year's manual is published (usually around August). The monthly freshness check flags new curriculum announcements.

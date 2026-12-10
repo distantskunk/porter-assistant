@@ -1,14 +1,8 @@
-# Scripture books, chapter counts and link patterns
+# Scripture books and chapter counts
 
-Use this to check a scripture reference and build its link when the Porter Assistant connector's check_scripture_references isn't available. It checks books and chapter counts, not verse wording: if a verse matters, read it before quoting.
+Use this to check a scripture reference when the Porter Assistant connector's check_scripture_references isn't available. It checks books and chapter counts, not verse wording: if a verse matters, read it before quoting. For the link, find the chapter on the Church's official website by search and link to the verse there; never construct a link from this table.
 
-Link pattern:
-
-- Chapter: https://www.churchofjesuschrist.org/study/scriptures/{volume}/{book}/{chapter}?lang=eng
-- Verse: add &id=p{first verse}#p{first verse}. Example: Alma 32:21 → https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=eng&id=p21#p21
-- Doctrine and Covenants sections use volume dc-testament and book dc (D&C 121:7 → .../dc-testament/dc/121?lang=eng&id=p7#p7). Official Declarations use book od.
-
-Reject a reference whose book isn't listed or whose chapter is higher than the count. Book segments come from the scripture tables of contents on ChurchofJesusChrist.org (November 2026).
+Reject a reference whose book isn't listed or whose chapter is higher than the count. Book names and chapter counts come from the scripture tables of contents on the Church's official website (November 2026).
 
 
 ## Old Testament (volume: ot)
